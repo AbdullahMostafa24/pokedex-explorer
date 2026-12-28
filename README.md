@@ -2,7 +2,7 @@
 
 A Pokémon browser built with Next.js (App Router). It is the first project of my frontend portfolio, built to practice server rendering, caching and revalidation, data fetching, and loading and error handling.
 
-> Status: work in progress.
+https://pokedex-explorer-theta.vercel.app/
 
 **Live demo:** [Pokédex Explorer](https://pokedex-explorer-theta.vercel.app/)
 
